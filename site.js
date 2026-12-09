@@ -1,3 +1,5 @@
+// Visitors who reach the GitHub Pages copy are sent to the main site (the canonical address in index.html).
+if (location.hostname.endsWith(".github.io")) location.replace(document.querySelector("link[rel=canonical]").href);
 const IMG = {"logo": "media/site/logo.webp", "emb": "media/site/emb.webp", "founder": "media/site/founder.webp", "fan": "media/site/fan.jpeg", "krishna": "media/site/krishna.jpeg", "mp": "media/site/mp.jpeg", "baby": "media/site/baby.jpeg", "school": "media/site/school.jpeg", "bday": "media/site/bday.jpeg", "ent": "media/site/ent.jpeg"};const VIDEO_POSTERS = ["media/site/poster-1.jpg", "media/site/poster-2.jpg", "media/site/poster-3.jpg", "media/site/poster-4.jpg", "media/site/poster-5.jpg"];
 const V = ["media/site/event-1.mp4", "media/site/event-2.mp4", "media/site/event-3.mp4", "media/site/event-4.mp4", "media/site/event-5.mp4"];
 function vsrc(video, index) {
@@ -16,11 +18,6 @@ const CATALOGUE = [
   {
     "title": "Wedding",
     "photos": [
-      {
-        "title": "Gold Floral Wedding Stage",
-        "cover": "media/catalogue/01-cover.webp",
-        "full": "media/catalogue/01-full.webp"
-      },
       {
         "title": "Krishna–Radha Floral Arch",
         "original": "krishna"
