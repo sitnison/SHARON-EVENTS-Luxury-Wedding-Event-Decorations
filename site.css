@@ -281,3 +281,5 @@ nav.s{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,10,.
 
 /* reels: keep original 9:16 reel shape (client review reels) */
 .rl{align-items:flex-start}.rc{aspect-ratio:9/16!important;flex:0 0 min(260px,70vw)!important;background:#000}.rc video{width:100%;height:100%;object-fit:cover;background:#000}
+
+.svc-links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:28px}.svc-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--silver);text-decoration:underline;text-underline-offset:4px}.svc-links a:hover{color:var(--lime)}

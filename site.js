@@ -341,7 +341,8 @@ $$("[data-ig]").forEach(a=>a.href=IG);
 
 
 $("#mq").innerHTML=Array(2).fill("<span>Weddings</span><b>✦</b><span>Receptions</span><b>✦</b><span>Birthdays</span><b>✦</b><span>Corporate</span><b>✦</b><span>Photo Corners</span><b>✦</b>").join("").repeat(2);
-$("#sv").innerHTML=SERV.map(s=>`<article class="sc glass rv"><img src="${IMG[s[1]]}" alt="${s[0]}" loading="lazy"><div><h3>${s[0]}</h3><p>${s[2]}</p><a href="#contact">Enquire →</a></div></article>`).join("");
+const SERV_PAGE={krishna:"wedding-decoration",fan:"reception-decoration",baby:"baby-shower-decoration",bday:"birthday-decoration",school:"birthday-decoration",ent:"entrance-decoration"};
+$("#sv").innerHTML=SERV.map(s=>`<article class="sc glass rv"><img src="${IMG[s[1]]}" alt="${s[0]}" loading="lazy"><div><h3>${s[0]}</h3><p>${s[2]}</p><a href="${SERV_PAGE[s[1]]?`./${SERV_PAGE[s[1]]}/`:"#contact"}">${SERV_PAGE[s[1]]?"See photos":"Enquire"} →</a></div></article>`).join("");
 const catalogueIndex = $("#catalogue-index");
 const catalogueCollection = $("#catalogue-collection");
 const catalogueCards = $("#catalogue-cards");

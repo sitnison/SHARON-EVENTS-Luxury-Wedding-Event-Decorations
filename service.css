@@ -1,0 +1,27 @@
+/* Service pages (wedding-decoration/ and the others) */
+.service main{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,48px)}
+.service .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,5vw,48px);border-bottom:1px solid var(--line)}
+.service .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.35rem}
+.service .brand img{width:46px;height:auto}
+.service .call{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--lime)}
+.service .intro{padding:clamp(40px,7vw,84px) 0 clamp(32px,5vw,56px);max-width:760px}
+.service .crumb{font-size:.88rem;color:var(--silver);margin-bottom:20px}.service .crumb a{text-decoration:underline;text-underline-offset:3px}
+.service h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1}
+.service .where{margin:16px 0 20px;color:var(--lime)}
+.service .lead{font-size:1.1rem;color:var(--silver);max-width:60ch}
+.service .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.service .parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.service h2{font-size:1.7rem;text-transform:none;line-height:1.15;margin-bottom:8px}
+.service .parts p,.service .faq p{color:var(--silver);max-width:62ch}
+.service .shots{columns:3 280px;column-gap:16px;padding:32px 0;scroll-margin-top:16px}
+.service .shots figure{break-inside:avoid;margin:0 0 20px}
+.service .shots img{width:100%;height:auto;border-radius:12px;background:var(--ink2)}
+.service .shots figcaption{padding-top:8px;font-size:.92rem;color:var(--silver)}
+.service .faq{padding:32px 0;border-top:1px solid var(--line)}
+.service .faq h3{font-family:var(--sans);font-weight:600;font-size:1.05rem;line-height:1.4;margin:20px 0 4px}
+.service .faq .btn{margin-top:28px}
+.service nav.more{position:static;display:block;padding:32px 0 48px;border-top:1px solid var(--line)}
+.service .more div{display:flex;flex-wrap:wrap;gap:4px 28px}
+.service .more a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.service footer{padding:28px 20px 36px}
+.service a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
