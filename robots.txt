@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sharon-events-luxury-wedding-event.vercel.app/sitemap.xml
+Sitemap: https://sharonevents.vercel.app/sitemap.xml

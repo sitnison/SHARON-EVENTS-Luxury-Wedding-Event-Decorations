@@ -25,5 +25,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/((?!google3074ed8da3c1f670\\.html).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "sharon-events-luxury-wedding-event.vercel.app"
+        }
+      ],
+      "destination": "https://sharonevents.vercel.app/$1",
+      "permanent": true
+    }
   ]
 }
